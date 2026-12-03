@@ -12,6 +12,7 @@ venv/
 .build/executed/
 .build/logs/
 .build/__pycache__/
+.build/*.txt
 
 # Локальные инструменты (gh CLI и прочее)
 .tools/
