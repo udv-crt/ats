@@ -1,33 +1,17 @@
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
+# Окружение курса — не выкладываем в репозиторий
 .venv/
-venv/
 
-# Jupyter
+# Результаты работы уроков создаются заново
+work/
+
+# Служебные файлы
+__pycache__/
+*.pyc
 .ipynb_checkpoints/
 
-# Сборка и прогон ноутбуков
-.build/executed/
-.build/logs/
-.build/__pycache__/
-.build/*.txt
-
-# Локальные инструменты (gh CLI и прочее)
+# Локальные инструменты (gh CLI и прочее), в комплект курса не входят
 .tools/
 
-# Крупные артефакты
-output/*.avi
-output/*.mp4
-
-# Черновые скрипты-пробы
-.probe*.py
-.probe_sheet.png
-.fragment_*.txt
-
-# Служебные файлы ОС и IDE
-.DS_Store
-Thumbs.db
-.vscode/
-.idea/
+# Исходники для сборки наборов данных (в комплект не входят)
+data/raw_orl/
+data/raw_olivetti/
