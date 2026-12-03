@@ -1,0 +1,794 @@
+[
+  {
+    "file": "scene_000.jpg",
+    "label": "stop",
+    "title": "Стоп",
+    "box": [
+      581,
+      61,
+      207,
+      207
+    ]
+  },
+  {
+    "file": "scene_001.jpg",
+    "label": "stop",
+    "title": "Стоп",
+    "box": [
+      701,
+      419,
+      137,
+      137
+    ]
+  },
+  {
+    "file": "scene_002.jpg",
+    "label": "stop",
+    "title": "Стоп",
+    "box": [
+      750,
+      11,
+      220,
+      220
+    ]
+  },
+  {
+    "file": "scene_003.jpg",
+    "label": "stop",
+    "title": "Стоп",
+    "box": [
+      156,
+      262,
+      175,
+      175
+    ]
+  },
+  {
+    "file": "scene_004.jpg",
+    "label": "stop",
+    "title": "Стоп",
+    "box": [
+      535,
+      270,
+      225,
+      225
+    ]
+  },
+  {
+    "file": "scene_005.jpg",
+    "label": "stop",
+    "title": "Стоп",
+    "box": [
+      55,
+      306,
+      182,
+      182
+    ]
+  },
+  {
+    "file": "scene_006.jpg",
+    "label": "stop",
+    "title": "Стоп",
+    "box": [
+      294,
+      8,
+      157,
+      157
+    ]
+  },
+  {
+    "file": "scene_007.jpg",
+    "label": "stop",
+    "title": "Стоп",
+    "box": [
+      585,
+      205,
+      228,
+      228
+    ]
+  },
+  {
+    "file": "scene_008.jpg",
+    "label": "stop",
+    "title": "Стоп",
+    "box": [
+      188,
+      309,
+      191,
+      191
+    ]
+  },
+  {
+    "file": "scene_009.jpg",
+    "label": "stop",
+    "title": "Стоп",
+    "box": [
+      408,
+      179,
+      126,
+      126
+    ]
+  },
+  {
+    "file": "scene_010.jpg",
+    "label": "stop",
+    "title": "Стоп",
+    "box": [
+      102,
+      150,
+      117,
+      117
+    ]
+  },
+  {
+    "file": "scene_011.jpg",
+    "label": "stop",
+    "title": "Стоп",
+    "box": [
+      699,
+      144,
+      238,
+      238
+    ]
+  },
+  {
+    "file": "scene_012.jpg",
+    "label": "speed40",
+    "title": "Ограничение 40",
+    "box": [
+      287,
+      22,
+      165,
+      165
+    ]
+  },
+  {
+    "file": "scene_013.jpg",
+    "label": "speed40",
+    "title": "Ограничение 40",
+    "box": [
+      139,
+      337,
+      224,
+      224
+    ]
+  },
+  {
+    "file": "scene_014.jpg",
+    "label": "speed40",
+    "title": "Ограничение 40",
+    "box": [
+      620,
+      153,
+      185,
+      185
+    ]
+  },
+  {
+    "file": "scene_015.jpg",
+    "label": "speed40",
+    "title": "Ограничение 40",
+    "box": [
+      232,
+      234,
+      173,
+      173
+    ]
+  },
+  {
+    "file": "scene_016.jpg",
+    "label": "speed40",
+    "title": "Ограничение 40",
+    "box": [
+      229,
+      136,
+      87,
+      87
+    ]
+  },
+  {
+    "file": "scene_017.jpg",
+    "label": "speed40",
+    "title": "Ограничение 40",
+    "box": [
+      162,
+      301,
+      160,
+      160
+    ]
+  },
+  {
+    "file": "scene_018.jpg",
+    "label": "speed40",
+    "title": "Ограничение 40",
+    "box": [
+      270,
+      165,
+      129,
+      129
+    ]
+  },
+  {
+    "file": "scene_019.jpg",
+    "label": "speed40",
+    "title": "Ограничение 40",
+    "box": [
+      155,
+      77,
+      119,
+      119
+    ]
+  },
+  {
+    "file": "scene_020.jpg",
+    "label": "speed40",
+    "title": "Ограничение 40",
+    "box": [
+      202,
+      83,
+      113,
+      113
+    ]
+  },
+  {
+    "file": "scene_021.jpg",
+    "label": "speed40",
+    "title": "Ограничение 40",
+    "box": [
+      283,
+      151,
+      133,
+      133
+    ]
+  },
+  {
+    "file": "scene_022.jpg",
+    "label": "speed40",
+    "title": "Ограничение 40",
+    "box": [
+      392,
+      329,
+      203,
+      203
+    ]
+  },
+  {
+    "file": "scene_023.jpg",
+    "label": "speed40",
+    "title": "Ограничение 40",
+    "box": [
+      622,
+      494,
+      141,
+      141
+    ]
+  },
+  {
+    "file": "scene_024.jpg",
+    "label": "pedestrian",
+    "title": "Пешеходный переход",
+    "box": [
+      228,
+      302,
+      191,
+      191
+    ]
+  },
+  {
+    "file": "scene_025.jpg",
+    "label": "pedestrian",
+    "title": "Пешеходный переход",
+    "box": [
+      21,
+      252,
+      156,
+      156
+    ]
+  },
+  {
+    "file": "scene_026.jpg",
+    "label": "pedestrian",
+    "title": "Пешеходный переход",
+    "box": [
+      268,
+      119,
+      183,
+      183
+    ]
+  },
+  {
+    "file": "scene_027.jpg",
+    "label": "pedestrian",
+    "title": "Пешеходный переход",
+    "box": [
+      299,
+      160,
+      155,
+      155
+    ]
+  },
+  {
+    "file": "scene_028.jpg",
+    "label": "pedestrian",
+    "title": "Пешеходный переход",
+    "box": [
+      128,
+      169,
+      132,
+      132
+    ]
+  },
+  {
+    "file": "scene_029.jpg",
+    "label": "pedestrian",
+    "title": "Пешеходный переход",
+    "box": [
+      136,
+      136,
+      136,
+      136
+    ]
+  },
+  {
+    "file": "scene_030.jpg",
+    "label": "pedestrian",
+    "title": "Пешеходный переход",
+    "box": [
+      113,
+      281,
+      189,
+      189
+    ]
+  },
+  {
+    "file": "scene_031.jpg",
+    "label": "pedestrian",
+    "title": "Пешеходный переход",
+    "box": [
+      401,
+      143,
+      141,
+      141
+    ]
+  },
+  {
+    "file": "scene_032.jpg",
+    "label": "pedestrian",
+    "title": "Пешеходный переход",
+    "box": [
+      280,
+      161,
+      114,
+      114
+    ]
+  },
+  {
+    "file": "scene_033.jpg",
+    "label": "pedestrian",
+    "title": "Пешеходный переход",
+    "box": [
+      239,
+      44,
+      70,
+      70
+    ]
+  },
+  {
+    "file": "scene_034.jpg",
+    "label": "pedestrian",
+    "title": "Пешеходный переход",
+    "box": [
+      571,
+      216,
+      257,
+      257
+    ]
+  },
+  {
+    "file": "scene_035.jpg",
+    "label": "pedestrian",
+    "title": "Пешеходный переход",
+    "box": [
+      357,
+      38,
+      179,
+      179
+    ]
+  },
+  {
+    "file": "scene_036.jpg",
+    "label": "children",
+    "title": "Дети",
+    "box": [
+      432,
+      45,
+      170,
+      170
+    ]
+  },
+  {
+    "file": "scene_037.jpg",
+    "label": "children",
+    "title": "Дети",
+    "box": [
+      50,
+      243,
+      99,
+      99
+    ]
+  },
+  {
+    "file": "scene_038.jpg",
+    "label": "children",
+    "title": "Дети",
+    "box": [
+      358,
+      13,
+      73,
+      73
+    ]
+  },
+  {
+    "file": "scene_039.jpg",
+    "label": "children",
+    "title": "Дети",
+    "box": [
+      204,
+      117,
+      137,
+      137
+    ]
+  },
+  {
+    "file": "scene_040.jpg",
+    "label": "children",
+    "title": "Дети",
+    "box": [
+      261,
+      328,
+      222,
+      222
+    ]
+  },
+  {
+    "file": "scene_041.jpg",
+    "label": "children",
+    "title": "Дети",
+    "box": [
+      275,
+      232,
+      203,
+      203
+    ]
+  },
+  {
+    "file": "scene_042.jpg",
+    "label": "children",
+    "title": "Дети",
+    "box": [
+      267,
+      327,
+      225,
+      225
+    ]
+  },
+  {
+    "file": "scene_043.jpg",
+    "label": "children",
+    "title": "Дети",
+    "box": [
+      15,
+      31,
+      115,
+      115
+    ]
+  },
+  {
+    "file": "scene_044.jpg",
+    "label": "children",
+    "title": "Дети",
+    "box": [
+      464,
+      177,
+      195,
+      195
+    ]
+  },
+  {
+    "file": "scene_045.jpg",
+    "label": "children",
+    "title": "Дети",
+    "box": [
+      253,
+      207,
+      59,
+      59
+    ]
+  },
+  {
+    "file": "scene_046.jpg",
+    "label": "children",
+    "title": "Дети",
+    "box": [
+      305,
+      80,
+      77,
+      77
+    ]
+  },
+  {
+    "file": "scene_047.jpg",
+    "label": "children",
+    "title": "Дети",
+    "box": [
+      224,
+      82,
+      54,
+      54
+    ]
+  },
+  {
+    "file": "scene_048.jpg",
+    "label": "bike",
+    "title": "Велосипедная дорожка",
+    "box": [
+      194,
+      36,
+      114,
+      114
+    ]
+  },
+  {
+    "file": "scene_049.jpg",
+    "label": "bike",
+    "title": "Велосипедная дорожка",
+    "box": [
+      22,
+      75,
+      97,
+      97
+    ]
+  },
+  {
+    "file": "scene_050.jpg",
+    "label": "bike",
+    "title": "Велосипедная дорожка",
+    "box": [
+      95,
+      114,
+      126,
+      126
+    ]
+  },
+  {
+    "file": "scene_051.jpg",
+    "label": "bike",
+    "title": "Велосипедная дорожка",
+    "box": [
+      262,
+      68,
+      151,
+      151
+    ]
+  },
+  {
+    "file": "scene_052.jpg",
+    "label": "bike",
+    "title": "Велосипедная дорожка",
+    "box": [
+      311,
+      256,
+      137,
+      137
+    ]
+  },
+  {
+    "file": "scene_053.jpg",
+    "label": "bike",
+    "title": "Велосипедная дорожка",
+    "box": [
+      193,
+      72,
+      121,
+      121
+    ]
+  },
+  {
+    "file": "scene_054.jpg",
+    "label": "bike",
+    "title": "Велосипедная дорожка",
+    "box": [
+      261,
+      202,
+      150,
+      150
+    ]
+  },
+  {
+    "file": "scene_055.jpg",
+    "label": "bike",
+    "title": "Велосипедная дорожка",
+    "box": [
+      395,
+      12,
+      110,
+      110
+    ]
+  },
+  {
+    "file": "scene_056.jpg",
+    "label": "bike",
+    "title": "Велосипедная дорожка",
+    "box": [
+      316,
+      238,
+      136,
+      136
+    ]
+  },
+  {
+    "file": "scene_057.jpg",
+    "label": "bike",
+    "title": "Велосипедная дорожка",
+    "box": [
+      289,
+      335,
+      214,
+      214
+    ]
+  },
+  {
+    "file": "scene_058.jpg",
+    "label": "bike",
+    "title": "Велосипедная дорожка",
+    "box": [
+      159,
+      299,
+      115,
+      115
+    ]
+  },
+  {
+    "file": "scene_059.jpg",
+    "label": "bike",
+    "title": "Велосипедная дорожка",
+    "box": [
+      568,
+      201,
+      166,
+      166
+    ]
+  },
+  {
+    "file": "scene_060.jpg",
+    "label": "noentry",
+    "title": "Въезд запрещён",
+    "box": [
+      938,
+      200,
+      116,
+      116
+    ]
+  },
+  {
+    "file": "scene_061.jpg",
+    "label": "noentry",
+    "title": "Въезд запрещён",
+    "box": [
+      377,
+      18,
+      97,
+      97
+    ]
+  },
+  {
+    "file": "scene_062.jpg",
+    "label": "noentry",
+    "title": "Въезд запрещён",
+    "box": [
+      798,
+      121,
+      227,
+      227
+    ]
+  },
+  {
+    "file": "scene_063.jpg",
+    "label": "noentry",
+    "title": "Въезд запрещён",
+    "box": [
+      30,
+      64,
+      140,
+      140
+    ]
+  },
+  {
+    "file": "scene_064.jpg",
+    "label": "noentry",
+    "title": "Въезд запрещён",
+    "box": [
+      287,
+      329,
+      120,
+      120
+    ]
+  },
+  {
+    "file": "scene_065.jpg",
+    "label": "noentry",
+    "title": "Въезд запрещён",
+    "box": [
+      55,
+      156,
+      130,
+      130
+    ]
+  },
+  {
+    "file": "scene_066.jpg",
+    "label": "noentry",
+    "title": "Въезд запрещён",
+    "box": [
+      409,
+      123,
+      229,
+      229
+    ]
+  },
+  {
+    "file": "scene_067.jpg",
+    "label": "noentry",
+    "title": "Въезд запрещён",
+    "box": [
+      202,
+      70,
+      167,
+      167
+    ]
+  },
+  {
+    "file": "scene_068.jpg",
+    "label": "noentry",
+    "title": "Въезд запрещён",
+    "box": [
+      565,
+      168,
+      103,
+      103
+    ]
+  },
+  {
+    "file": "scene_069.jpg",
+    "label": "noentry",
+    "title": "Въезд запрещён",
+    "box": [
+      55,
+      82,
+      103,
+      103
+    ]
+  },
+  {
+    "file": "scene_070.jpg",
+    "label": "noentry",
+    "title": "Въезд запрещён",
+    "box": [
+      171,
+      234,
+      130,
+      130
+    ]
+  },
+  {
+    "file": "scene_071.jpg",
+    "label": "noentry",
+    "title": "Въезд запрещён",
+    "box": [
+      466,
+      85,
+      199,
+      199
+    ]
+  }
+]

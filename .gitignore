@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Сборка и прогон ноутбуков
+.build/executed/
+.build/logs/
+.build/__pycache__/
+
+# Локальные инструменты (gh CLI и прочее)
+.tools/
+
+# Крупные артефакты
+output/*.avi
+output/*.mp4
+
+# Черновые скрипты-пробы
+.probe*.py
+.probe_sheet.png
+.fragment_*.txt
+
+# Служебные файлы ОС и IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
