@@ -148,10 +148,10 @@ section("Учебные данные")
 
 EXPECTED = {
     "data/demo": ("фотографии и видео", 10),
-    "data/faces_demo": ("база лиц: 3 человека", 36),
+    "data/faces_demo": ("база лиц: 4 человека", 48),
     "data/faces_orl": ("база лиц: 40 человек", 400),
     "data/signs": ("набор дорожных знаков", 130),
-    "notebooks": ("ноутбуки уроков", 10),
+    "notebooks": ("ноутбуки уроков", 17),
 }
 
 for relative, (description, minimum) in EXPECTED.items():
